@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --store-primary: #dc1d60;
+  --store-primary-fg: #ffffff;
+  --store-accent: #1e2d6c;
+  --store-primary-muted: color-mix(in srgb, #dc1d60 14%, white);
+  --store-focus: #dc1d60;
+}
+
+body {
+  font-family: "Geist", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  background-color: #ffffff;
+  color: #1f2937;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.mock-shell-bg {
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+}
